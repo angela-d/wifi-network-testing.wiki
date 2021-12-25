@@ -6,13 +6,7 @@ Before you begin, there's a few things you have to do.
 At some point, this process will be simplified.  Third-party use was initially an after-thought.
 
 ## Windows Pre-Setup
-Your Windows users will need [Git with Git Bash](https://git-scm.com/download/win) already installed - since this application is written in bash/shell, this was the easiest way to make it cross-platform without a complete rewrite. 
-
-Use of the app in Windows utilizes the Bash that's bundled with Git when you install the 3rd-party software option.  Bash is native to Mac & Linux, which forgoes this extra requirement for those operating systems.
-
-  <img src="https://github.com/angela-d/wifi-network-testing/raw/master/img/bashyes.PNG" width="100">
-
-  - During installation setup, be sure to select **Git from the command line and also from 3rd-party software**
+Using this app on Windows has an [extra requirement](https://github.com/angela-d/wifi-network-testing/wiki/Windows-Install)
 
 ## Setup
 1. Clone the codebase to a remote repo of your choice
