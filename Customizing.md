@@ -13,15 +13,26 @@ After initial setup, your config is saved to:
 This config file is originally copied from your installations `config-template.conf` - in an enterprise scenario, you'll modify `config-template.conf` to suit your organization, before deployment.
 
 In this directory, you'll see **config.conf**, modify any option to suit your environment.
+
+### Enterprise variables
 - INTERNAL_CHECK=print.example.com
 - ORGNAME=Example
 - NAT_IP=9.9.9.9.
 - NS1=172.16.4.1
 - NS2=172.16.4.2
 - ORG_DNS=example.com
-- AP_LIST=http://arrays.example.com/arrays.txt
-- MAC_LIST=http://arrays.example.com/macs.txt
-  - These options are not used unless in an enterprise scenario.
+- AP_LIST=[http://arrays.example.com/arrays.txt](https://raw.githubusercontent.com/angela-d/wifi-network-testing/master/example/arrays.txt)
+  - A text file hosted on your intranet that your client machines can access.  Modify the list and name your access points alongside their MAC, like in the linked example
+- MAC_LIST=[http://arrays.example.com/macs.txt](http://standards-oui.ieee.org/oui/oui.txt)
+  - A locally-hosted copy (on your intranet) of the MAC list from [standards-oui.ieee.org](http://standards-oui.ieee.org)
+
+
+**The above options are not used unless in an enterprise scenario.**
+
+
+***
+***
+
 
 - LATENCY_DEST=http://status.example.com/
   - Some ISPs offer latency test domains for you to use, if you have one available to you, enter it here.  Something like `http://status.[someisp].com`
