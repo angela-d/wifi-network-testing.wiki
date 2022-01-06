@@ -1,6 +1,6 @@
 # Overview
 After initial setup, your config is saved to:
-- Cross-platform short-hand path: 
+- Cross-platform short-hand path:
   - `~/.nettest` or `$HOME/.nettest`
 - Linux:
   - `/home/myuser/.nettest`
@@ -60,12 +60,18 @@ After first run, you may also find a copy of **mac.cache**, which is obtained fr
 
 
 ## Alpha-numeric files
+![nettest caches](img/nerttestdir.png)
 You will also see several text files like the following, appear:
 - 308BB2
 - DCA632
 
-and so on.  These are caches of neighboring router lookups.  Open one of the files and you'll see something like:
+...and so on.  These are caches of neighboring router lookups.  
+
+
+Open one of the files and you'll see something like:
 ```text
 Cisco Systems, Inc
 ```
 meaning one of your neighbors with the MAC prefix of `308BB2` are using a Cisco-made router.  As this won't change and will continually appear in your tests, subsequent tests will be faster because that lookup already has been cached.
+
+How many and which appear can vary by your neighboring usage.
