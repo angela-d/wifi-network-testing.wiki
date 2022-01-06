@@ -38,7 +38,10 @@ In this directory, you'll see **config.conf**, modify any option to suit your en
   - If the **ifconfig** command resides elsewhere, specify such here. In the application, its triggered by the `$IFCFG` variable.
 
 - PINGPROTOCOL=""
- - See: [ping: socket: Address family not supported by protocol](https://github.com/iputils/iputils/issues/293) - On Debian at least, ping defaults to ipv6 and will throw this error if you're not using ipv6 on your network. Leave blank to let your OS/ping decide, or set `-4` for ipv4 only, or `-6` to force ipv6 for pings.
+  - See: [ping: socket: Address family not supported by protocol](https://github.com/iputils/iputils/issues/293) - On Debian at least, ping defaults to ipv6 and will throw this error if you're not using ipv6 on your network. 
+    - Leave blank/default: let your OS/ping decide
+    - IPv4 only: `PINGPROTOCOL="-4"`
+    - IPv6 only: `PINGPROTOCOL="-6"`
 
 - AP_MANUFACTURER=Ubiquiti
   - Expected manufacturer of the access points - will colorize a warning if a match is not met. If the manufacturer name has a space in it, use the first part of the name only. Instead of Xirrus, Inc. use Xirrus. This is obtained from the [OUI list](http://standards-oui.ieee.org/oui/oui.txt) the connected router's MAC is compared to.
@@ -57,6 +60,8 @@ In this directory, you'll see **config.conf**, modify any option to suit your en
 ## mac.cache file
 After first run, you may also find a copy of **mac.cache**, which is obtained from the [OUI list](http://standards-oui.ieee.org/oui/oui.txt) as this information doesn't change frequently, it's not necessary to go out and check it each time you run a test; a local copy is saved for you.
 
+Open in any text editor to view it's contents.
+
 
 
 ## Alpha-numeric files
@@ -68,11 +73,13 @@ You will also see several text files like the following, appear:
 ...and so on.  These are caches of neighboring router lookups.  
 
 
-Open one of the files and you'll see something like:
+Open one of the files in a text editor and you'll see something like:
 ```text
 Cisco Systems, Inc
 ```
-meaning one of your neighbors with the MAC prefix of `308BB2` are using a Cisco-made router.  As this won't change and will continually appear in your tests, subsequent tests will be faster because that lookup already has been cached.
+meaning one of your neighbors with the MAC prefix of `308BB2` are using a Cisco-made router.  
+
+As this won't change and will continually appear in your tests, subsequent tests will be faster because that lookup already has been cached.
 
 How many and which appear can vary by your neighboring usage.
 
