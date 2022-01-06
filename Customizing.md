@@ -75,3 +75,6 @@ Cisco Systems, Inc
 meaning one of your neighbors with the MAC prefix of `308BB2` are using a Cisco-made router.  As this won't change and will continually appear in your tests, subsequent tests will be faster because that lookup already has been cached.
 
 How many and which appear can vary by your neighboring usage.
+
+## config.conf.bak
+This is a backup of the file before it gets modified.  Feel free to delete it.
