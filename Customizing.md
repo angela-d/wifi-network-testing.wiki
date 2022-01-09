@@ -68,14 +68,17 @@ In this directory, you'll see **config.conf**, modify any option to suit your en
 
 
 
-## mac.cache file
+## ~/.nettest Content Explained
+What the stuff in the dotfile directory is all about.
+
+### mac.cache file
 After first run, you may also find a copy of **mac.cache**, which is obtained from the [OUI list](http://standards-oui.ieee.org/oui/oui.txt) as this information doesn't change frequently, it's not necessary to go out and check it each time you run a test; a local copy is saved for you.
 
 Open in any text editor to view it's contents.
 
 
 
-## Alpha-numeric files
+### Alpha-numeric files
 ![nettest caches](img/nerttestdir.png)
 You will also see several text files like the following, appear:
 - 308BB2
@@ -94,5 +97,21 @@ As this won't change and will continually appear in your tests, subsequent tests
 
 How many and which appear can vary by your neighboring usage.
 
-## config.conf.bak
+### config.conf.bak
 This is a backup of the file before it gets modified.  Feel free to delete it.
+
+## Create a Shortcut
+Optionally create a symbolic link so you can easily call upon the application with an alias instead of a path, or needing to be in its directory while inside the terminal (call it from anywhere).
+
+Symlink it, so you can run it like:
+```bash
+ntest
+```
+*(or whatever shortcut name you'd like to use)* instead of:
+```bash
+./nettest.sh
+```
+Change /path/to for the location where your git directory is, that way you'll always run the latest master version:
+```bash
+sudo ln -s /path/to/nettest.sh /usr/local/bin/ntest
+```
