@@ -11,7 +11,7 @@ Use of the app in Windows utilizes the Bash that's bundled with Git when you ins
   - During installation setup, be sure to select **Git from the command line and also from 3rd-party software**
 
 ## Setup
-Once Git with Git Bash is ready to go, you can follow the remaining [home install](https://github.com/angela-d/wifi-network-testing/wiki/Home-Install/) instructions.
+Once Git with Git Bash is ready to go, you can follow the remaining [first run](https://github.com/angela-d/wifi-network-testing/wiki/First-Run/) instructions.
 
 ## Bundled Software
 Some [open source dependencies are included](https://github.com/angela-d/wifi-network-testing/tree/master/windows) in this repo.
