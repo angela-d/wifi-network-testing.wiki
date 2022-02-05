@@ -19,6 +19,9 @@ usage: grep [-abcDEFGHhIiJLlmnOoqRSsUVvwxZ] [-A num] [-B num] [-C[num]]
 ```
 *This bug is only triggered on the single SSID; the overall list returned is unaffected.*
 
+### Setup - bug 2
+If an existing install of `speedtest` or `speedtest-cli` exists on Mac, [errors may occur](https://github.com/angela-d/wifi-network-testing/issues/5)
+- Should do a version check, possibly, or make sure the expected implementation of speedtest exists
 
 
 # Global Bug
