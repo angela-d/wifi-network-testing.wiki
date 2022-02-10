@@ -49,13 +49,16 @@ In this directory, you'll see **config.conf**, modify any option to suit your en
   - If the **ifconfig** command resides elsewhere, specify such here. In the application, its triggered by the `$IFCFG` variable.
 
 - PINGPROTOCOL=""
-  - See: [ping: socket: Address family not supported by protocol](https://github.com/iputils/iputils/issues/293) - On Debian at least, ping defaults to ipv6 and will throw this error if you're not using ipv6 on your network. 
+  - See: [ping: socket: Address family not supported by protocol](https://github.com/iputils/iputils/issues/293) - On Debian at least, ping defaults to ipv6 and will throw this error if you're not using ipv6 on your network.
     - Leave blank/default: let your OS/ping decide
     - IPv4 only: `PINGPROTOCOL="-4"`
     - IPv6 only: `PINGPROTOCOL="-6"`
 
 - AP_MANUFACTURER=Ubiquiti
   - Expected manufacturer of the access points - will colorize a warning if a match is not met. If the manufacturer name has a space in it, use the first part of the name only. Instead of Xirrus, Inc. use Xirrus. This is obtained from the [OUI list](http://standards-oui.ieee.org/oui/oui.txt) the connected router's MAC is compared to.
+
+- RELOAD_MENU=0
+  - If you want the main menu to auto-load after every test, set to `1`
 
 - DEFAULT_TEST=
   - Set a default test
@@ -115,3 +118,20 @@ Change /path/to for the location where your git directory is, that way you'll al
 ```bash
 sudo ln -s /path/to/nettest.sh /usr/local/bin/ntest
 ```
+
+## Hidden Test
+**Linux only**
+
+Running the script with the `c` argument will lead a quick test to see how occupied a channel is:
+
+![wifi channel lookup](img/channel-lookup.png)
+
+Run:
+```bash
+/path/to/nettest.sh c
+```
+or
+```bash
+ntest c
+```
+(replace `ntest` for your symlink or alias)
