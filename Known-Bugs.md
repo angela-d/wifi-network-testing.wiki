@@ -24,9 +24,6 @@ If an existing install of `speedtest` or `speedtest-cli` exists on Mac, [errors 
 - Should do a version check, possibly, or make sure the expected implementation of speedtest exists
 
 
-# Global Bug
-Codebase needs linting; some shellcheck specifications broke things on Mac, so additional testing is necessary when cleaning.
-
 ***
 ***
 Find other bugs or need help? [Post an issue](https://github.com/angela-d/wifi-network-testing/issues)
