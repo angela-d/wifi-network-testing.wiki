@@ -118,20 +118,3 @@ Change /path/to for the location where your git directory is, that way you'll al
 ```bash
 sudo ln -s /path/to/nettest.sh /usr/local/bin/ntest
 ```
-
-## Hidden Test
-**Linux only**
-
-Running the script with the `c` argument will lead a quick test to see how occupied a channel is:
-
-![wifi channel lookup](img/channel-lookup.png)
-
-Run:
-```bash
-/path/to/nettest.sh c
-```
-or
-```bash
-ntest c
-```
-(replace `ntest` for your symlink or alias)
