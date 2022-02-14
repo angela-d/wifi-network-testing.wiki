@@ -11,6 +11,10 @@ Use of the app in Windows utilizes the Bash that's bundled with Git when you ins
   - During installation setup, be sure to select **Git from the command line and also from 3rd-party software**
 
 ## Setup
+After you have Git Bash installed, take note this script has to be run from the Git Bash terminal (if you use command prompt or Powershell, it won't work, as the bash dependency stems from **Git Bash**)
+
+You can locate the Git Bash terminal by going to Start > search `Git Bash`
+
 Once Git with Git Bash is ready to go, you can follow the remaining [first run](https://github.com/angela-d/wifi-network-testing/wiki/First-Run/) instructions.
 
 ## Bundled Software
